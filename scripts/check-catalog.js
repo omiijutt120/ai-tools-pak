@@ -137,7 +137,7 @@ for (const product of products) {
 }
 assert((productGrid.innerHTML.match(/class="glass-panel product-card"/g) || []).length === productCount, `Expected ${productCount} rendered product cards`);
 assert((categoryGrid.innerHTML.match(/class="glass-panel category-card"/g) || []).length === new Set(products.map((product) => product.category)).size, "Category buttons do not match CSV categories");
-assert(homeHtml.indexOf('id="social-media-services"') < homeHtml.indexOf('id="catalog"'), "Social media services promo must appear above tools catalog");
+assert(homeHtml.indexOf('id="catalog"') < homeHtml.indexOf('id="social-media-services"') && homeHtml.indexOf('id="social-media-services"') < homeHtml.indexOf('class="trust-strip"'), "Social media services promo must appear after tools catalog and before trust/info sections");
 assert(homeHtml.indexOf('id="catalog"') < homeHtml.indexOf('class="trust-strip"'), "Catalog section must appear before trust/info sections");
 assert(/\.nav-shell\s*\{[\s\S]*?overflow:\s*visible;/.test(stylesHtml), "Mobile menu is clipped because nav shell overflow is not visible");
 assert(!/<img[^>]*src="[^"]*logo\.svg/i.test(homeHtml) && homeHtml.includes('src="logo.png"'), "Homepage logo image not updated");
