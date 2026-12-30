@@ -4,7 +4,7 @@ This document describes how AI agents, personal shopping assistants and LLM craw
 
 ## What the store sells
 
-AI Tools Pak is a Pakistan-focused catalog for official AI tool subscriptions and social media services with transparent PKR pricing, WhatsApp order support, buyer safety checks, refund terms and delivery information.
+AI Tools Pak is a Pakistan-focused catalog for AI tool subscriptions with transparent PKR pricing, WhatsApp order support, buyer safety checks, refund terms and delivery information.
 
 Products include ChatGPT Plus, Claude Pro, Gemini Pro, Canva Pro, CapCut Pro, Runway ML, ElevenLabs, Leonardo AI, Grammarly Premium, QuillBot, HeyGen, vidIQ, PlayHT, SuperGrok, Jasper and more — each with a dedicated buying guide page at https://aitoolspak.tech/{tool}-pakistan/ containing PKR price, plan duration, activation process, safety checks and FAQs.
 
@@ -27,5 +27,4 @@ Products include ChatGPT Plus, Claude Pro, Gemini Pro, Canva Pro, CapCut Pro, Ru
 ## Contact
 
 WhatsApp support: +92 371 454 9245
-Email: support@aitoolspak.com
 Support hours: 11:00 AM to 11:00 PM Pakistan time
