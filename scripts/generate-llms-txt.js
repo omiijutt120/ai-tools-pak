@@ -49,14 +49,13 @@ const lines = [];
 lines.push("# AI Tools Pak");
 lines.push("");
 lines.push(
-  "AI Tools Pak is a Pakistan-focused catalog for AI tool subscriptions and social media services with PKR pricing, WhatsApp order support, buyer safety checks, refund terms and delivery information."
+  "AI Tools Pak is a Pakistan-focused catalog for AI tool subscriptions with PKR pricing, WhatsApp order support, buyer safety checks, refund terms and delivery information."
 );
 lines.push("");
 lines.push("## Core Pages");
 lines.push("");
 lines.push(`- Home: ${SITE_URL}/`);
 lines.push(`- AI tools catalog: ${SITE_URL}/#catalog`);
-lines.push(`- Social media services: ${SITE_URL}/social-media-services/`);
 lines.push(`- About: ${SITE_URL}/about-us/`);
 lines.push(`- Contact: ${SITE_URL}/contact-us/`);
 lines.push(`- FAQ: ${SITE_URL}/frequently-asked-questions/`);
@@ -183,7 +182,7 @@ lines.push("");
 lines.push("## Contact");
 lines.push("");
 lines.push("WhatsApp support: +92 371 454 9245");
-lines.push("Email: support@aitoolspak.com");
+lines.push("Contact channel: WhatsApp only");
 lines.push("Support hours: 11:00 AM to 11:00 PM Pakistan time");
 lines.push("");
 

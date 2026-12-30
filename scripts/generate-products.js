@@ -78,7 +78,6 @@ const STATIC_SITEMAP_PATHS = [
   "veo-3-pakistan/",
   "capcut-pro-pakistan/",
   "grok-subscription-pakistan/",
-  "social-media-services/",
   "about-us/",
   "contact-us/",
   "privacy-policy/",
@@ -535,7 +534,6 @@ function productPageHtml(product, related) {
         <a class="brand" href="../"><img class="brand-logo" src="../logo.png" alt="AI Tools Pak" width="32" height="32"><span>AI Tools Pak</span></a>
         <div class="simple-links">
           <a href="../#catalog">AI tools</a>
-          <a href="../social-media-services/">Social services</a>
           <a href="../blog/chatgpt-plus-price-pakistan/">Blog</a>
           <a href="../about-us/">About</a>
           <a href="../contact-us/">Contact</a>
@@ -635,11 +633,10 @@ function productPageHtml(product, related) {
     <footer class="footer" role="contentinfo">
       <div>
         <a class="brand" href="../"><img class="brand-logo" src="../logo.png" alt="AI Tools Pak" width="32" height="32"><span>AI Tools Pak</span></a>
-        <p>Business name: AI Tools Pak<br>WhatsApp: +92 371 454 9245<br>Email: support@aitoolspak.com<br>Support: 11:00 AM - 11:00 PM Pakistan time</p>
+        <p>Business name: AI Tools Pak<br>WhatsApp: +92 371 454 9245<br>Support: 11:00 AM - 11:00 PM Pakistan time</p>
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="../#catalog">AI tools</a>
-        <a href="../social-media-services/">Social media services</a>
         <a href="../about-us/">About</a>
         <a href="../contact-us/">Contact</a>
         <a href="../privacy-policy/">Privacy</a>

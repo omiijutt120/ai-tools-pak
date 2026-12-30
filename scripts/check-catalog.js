@@ -137,7 +137,27 @@ for (const product of products) {
 }
 assert((productGrid.innerHTML.match(/class="glass-panel product-card"/g) || []).length === productCount, `Expected ${productCount} rendered product cards`);
 assert((categoryGrid.innerHTML.match(/class="glass-panel category-card"/g) || []).length === new Set(products.map((product) => product.category)).size, "Category buttons do not match CSV categories");
-assert(homeHtml.indexOf('id="catalog"') < homeHtml.indexOf('id="social-media-services"') && homeHtml.indexOf('id="social-media-services"') < homeHtml.indexOf('class="trust-strip"'), "Social media services promo must appear after tools catalog and before trust/info sections");
+assert(!homeHtml.includes('id="social-media-services"') && !homeHtml.includes("social-media-services/"), "Social media services promo/link must not appear on homepage (AdSense de-promotion)");
+// Regression guard: competitor email and social-services links must not return
+// to any indexable page (the noindex social-media-services page itself excluded).
+{
+  const rootDir = path.join(__dirname, "..");
+  const offenders = [];
+  const walk = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (entry.name === ".git" || entry.name === "social-media-services") continue;
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (entry.name.endsWith(".html")) {
+        const html = fs.readFileSync(full, "utf8");
+        if (html.includes("support@aitoolspak.com")) offenders.push(`${path.relative(rootDir, full)}: competitor email`);
+        if (/href="[^"]*social-media-services/.test(html)) offenders.push(`${path.relative(rootDir, full)}: social-media-services link`);
+      }
+    }
+  };
+  walk(rootDir);
+  assert(offenders.length === 0, `AdSense cleanup regression:\n${offenders.join("\n")}`);
+}
 assert(homeHtml.indexOf('id="catalog"') < homeHtml.indexOf('class="trust-strip"'), "Catalog section must appear before trust/info sections");
 assert(/\.nav-shell\s*\{[\s\S]*?overflow:\s*visible;/.test(stylesHtml), "Mobile menu is clipped because nav shell overflow is not visible");
 assert(!/<img[^>]*src="[^"]*logo\.svg/i.test(homeHtml) && homeHtml.includes('src="logo.png"'), "Homepage logo image not updated");

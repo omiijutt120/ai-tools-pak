@@ -72,11 +72,11 @@ function pageMainText(relPath, maxChars) {
 const out = [];
 out.push("# AI Tools Pak — Full Site Documentation");
 out.push("");
-out.push("AI Tools Pak is a Pakistan-focused catalog for AI tool subscriptions and social media services with PKR pricing, WhatsApp order support, buyer safety checks, refund terms and delivery information.");
+out.push("AI Tools Pak is a Pakistan-focused catalog for AI tool subscriptions with PKR pricing, WhatsApp order support, buyer safety checks, refund terms and delivery information.");
 out.push("");
 out.push(`Website: ${SITE_URL}`);
 out.push("WhatsApp support: +92 371 454 9245");
-out.push("Email: support@aitoolspak.com");
+out.push("Contact channel: WhatsApp only");
 out.push("Support hours: 11:00 AM to 11:00 PM Pakistan time");
 out.push("");
 out.push("## Core Pages");
@@ -84,7 +84,6 @@ out.push("");
 for (const [name, rel] of [
   ["Home", "index.html"],
   ["AI tools catalog", "index.html#catalog"],
-  ["Social media services", "social-media-services/index.html"],
   ["About", "about-us/index.html"],
   ["Contact", "contact-us/index.html"],
   ["FAQ", "frequently-asked-questions/index.html"],
