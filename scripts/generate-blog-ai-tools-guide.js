@@ -142,7 +142,7 @@ const bestPicks = `          <article class="glass-panel page-card">
                   <tr><td>Long writing and careful research</td><td>Claude Pro</td><td>Known for structured output, long-document help, rewriting and code explanation.</td></tr>
                   <tr><td>Software developers and coders</td><td>Claude Pro / DeepSeek</td><td>Claude for code review and reasoning, DeepSeek as a budget-friendly coding and Chat choice.</td></tr>
                   <tr><td>Podcasters and voice creators</td><td>ElevenLabs Creator</td><td>AI voice, narration, dubbing and speech content with clear credit limits.</td></tr>
-                  <tr><td>Social media and influencers</td><td>CapCut Pro / social services</td><td>CapCut Pro for editing; AI Tools Pak social media services for growth on Instagram, TikTok and YouTube.</td></tr>
+                  <tr><td>Social media and influencers</td><td>CapCut Pro</td><td>CapCut Pro for editing short-form video for Instagram, TikTok and YouTube.</td></tr>
                   <tr><td>Designers and marketers</td><td>Canva Pro</td><td>The most widely-used design subscription, with Pro features and team tools.</td></tr>
                   <tr><td>SEO and content teams</td><td>Semrush Pro</td><td>Keyword research, site audit and competitor analysis without a big budget.</td></tr>
                   <tr><td>Writers and students</td><td>Grammarly / QuillBot</td><td>Grammar correction, paraphrasing and tone polish for academic and content writing.</td></tr>
@@ -291,7 +291,6 @@ const faqs = [
   ["Is it safe to buy AI tools online in Pakistan?", "Buy from sellers who confirm the price, duration and access model in writing before payment, keep the conversation as proof, and never share your email password. See the safety checklist below."],
   ["What payment methods do you accept?", "Payment details are confirmed on WhatsApp after the order is agreed, with the amount fixed in PKR."],
   ["Can I compare all tools by price?", "Yes — the full price index below ranks every tool from lowest to highest PKR price, so you can find the cheapest AI subscription in Pakistan at a glance."],
-  ["Do you sell social media services too?", "Yes. AI Tools Pak also runs 487 priced social media services (Instagram, TikTok, YouTube, Facebook and more). See the social media services page for the full menu."],
   ["What is the difference between a subscription and API credits?", "A subscription gives you access to a consumer app (like ChatGPT Plus) for a fixed period. API credits give your own software the ability to call AI models directly, billed by usage."],
   ["Are you official resellers of OpenAI, Anthropic or Google?", "No. AI Tools Pak does not claim official partnership or authorization from OpenAI, Anthropic, Google, Meta, Alibaba or other owners unless written authorization exists. Product names belong to their owners."],
   ["Which AI assistant is best for students in Pakistan?", "For study, writing and exam prep, ChatGPT Plus is the most balanced all-round assistant. Claude Pro is a strong alternative for long essays and careful research. Compare both on their product pages."],
@@ -394,7 +393,6 @@ const pageHtml = `<!doctype html>
         <div class="simple-links">
           <a href="../../#product-guides">Products</a>
           <a href="../../#catalog">All AI tools</a>
-          <a href="../../social-media-services/">Social services</a>
           <a href="../../blog/">Blog</a>
           <a href="../../about-us/">About</a>
           <a href="../../contact-us/">Contact</a>
@@ -473,7 +471,6 @@ ${faqHtml}          </article>
             <ul>
               <li><a href="../../#catalog">Browse the full AI tools catalog</a></li>
               <li><a href="../../enterprise-ai-api-credits/">Enterprise AI API credits</a></li>
-              <li><a href="../../social-media-services/">Social media services in Pakistan</a></li>
               <li><a href="../../frequently-asked-questions/">General FAQ</a></li>
               <li><a href="../../about-us/">About AI Tools Pak</a></li>
               <li><a href="../../contact-us/">Contact AI Tools Pak</a></li>
@@ -497,7 +494,6 @@ ${blogGuidesHtml}            </ul>
               <li><strong>Categories:</strong> ${Object.keys(categories).length}</li>
               <li><strong>Price range:</strong> ${pkr(minPrice)} – ${pkr(maxPrice)}</li>
               <li><strong>Average price:</strong> ${pkr(avgPrice)}</li>
-              <li><strong>Social services:</strong> 487 priced services</li>
               <li><strong>Support hours:</strong> 11:00 AM – 11:00 PM PKT</li>
             </ul>
           </div>
@@ -511,12 +507,11 @@ ${blogGuidesHtml}            </ul>
     <footer class="footer" role="contentinfo">
       <div>
         <a class="brand" href="../../"><img class="brand-logo" src="../../logo.png" alt="AI Tools Pak" width="32" height="32"><span>AI Tools Pak</span></a>
-        <p>Business name: AI Tools Pak<br>WhatsApp: +92 371 454 9245<br>Email: support@aitoolspak.com<br>Support: 11:00 AM - 11:00 PM Pakistan time</p>
+        <p>Business name: AI Tools Pak<br>WhatsApp: +92 371 454 9245<br>Support: 11:00 AM - 11:00 PM Pakistan time</p>
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="../../#product-guides">Products</a>
         <a href="../../#catalog">AI tools</a>
-        <a href="../../social-media-services/">Social media services</a>
         <a href="../../about-us/">About</a>
         <a href="../../contact-us/">Contact</a>
         <a href="../../privacy-policy/">Privacy</a>
